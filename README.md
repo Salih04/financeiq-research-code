@@ -1,5 +1,15 @@
 # FinanceIQ research code
 
+FinanceIQ began as my bachelor thesis at Bahçeşehir University (grade A), a study of Borsa Istanbul stocks. It asked one question: does a score built from one year's company fundamentals rank companies by the next year's return? A publication-lag audit on 4 October 2026 withdrew the capstone's original evidence, and it was replaced by a point-in-time evaluation. The project now continues as a research program aimed at papers. This repository holds the code, synthetic test fixtures and paper design documents. It holds no data and no results.
+
+```mermaid
+flowchart TD
+    A["Capstone v1<br/>(private archive)"] -->|"publication-lag<br/>audit, 4 Oct 2026"| B["Original<br/>evidence<br/>withdrawn"]
+    B --> C["Point-in-time<br/>evaluation<br/>(private archive)"]
+    C --> D["Research<br/>program"]
+    D --> E["This repository<br/>code, synthetic<br/>fixtures,<br/>79 synthetic<br/>tests"]
+```
+
 Public code repository: [https://github.com/Salih04/financeiq-research-code](https://github.com/Salih04/financeiq-research-code). Research support only; not investment advice.
 
 This repository starts with a fresh Git root. It contains research and backend source,
@@ -28,6 +38,15 @@ native 2022 fixture interoperability checks, and 12 FIQ-07 F1/F2 contract
 checks. The runner fails on missing tests, skips, or file-list drift.
 It does not execute legacy pipelines, acquire data, query SQL or touch holdouts.
 See [test accounting](docs/TEST_ACCOUNTING.md) for the private suite boundaries.
+
+## How to read this repository
+
+1. Read the opening of this file for what is and is not published. There is no data, no result file and no deployable app here.
+2. Read the [research charter](docs/process/RESEARCH_CHARTER.md). It explains what the capstone was, what was withdrawn, and the rules the research program follows.
+3. Read the [owner decision addendum](docs/research/OWNER_DECISION_ADDENDUM.md) to see which design decisions are adopted and which are still open or blocked.
+4. Read the [test accounting](docs/TEST_ACCOUNTING.md) to see which tests run in public and which exist only in the private archive.
+5. Run the synthetic tests (see Verification above) to check the public code.
+6. Read the paper designs listed below.
 
 ## Research boundaries and papers
 
