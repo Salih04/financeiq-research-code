@@ -3,11 +3,11 @@
 FinanceIQ began as a university capstone on Borsa Istanbul stocks. It asked one question: does a score built from one year's company fundamentals rank companies by the next year's return? A publication-lag audit on 4 October 2026 withdrew the capstone's original evidence, and it was replaced by a point-in-time evaluation. The project now continues as a research program aimed at papers. This repository holds the code, synthetic test fixtures and paper design documents. It holds no data and no results.
 
 ```mermaid
-flowchart LR
-    A["Capstone v1<br/>(private<br/>archive)"] -->|"publication-lag<br/>audit<br/>4 Oct 2026"| B["Original<br/>evidence<br/>withdrawn"]
-    B --> C["Point-in-time<br/>evaluation<br/>(private<br/>archive)"]
-    C --> D["Research<br/>program"]
-    D --> E["This repository<br/>code, fixtures,<br/>79 synthetic<br/>tests"]
+flowchart TD
+    A["Capstone v1<br/>(private archive)"] -->|"publication-lag audit, 4 Oct 2026"| B["Original evidence withdrawn"]
+    B --> C["Point-in-time evaluation<br/>(private archive)"]
+    C --> D["Research program"]
+    D --> E["This repository<br/>code, synthetic fixtures,<br/>79 synthetic tests"]
 ```
 
 Public code repository: [https://github.com/Salih04/financeiq-research-code](https://github.com/Salih04/financeiq-research-code). Research support only; not investment advice.
