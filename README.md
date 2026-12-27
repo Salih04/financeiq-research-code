@@ -4,10 +4,10 @@ FinanceIQ began as a university capstone on Borsa Istanbul stocks. It asked one 
 
 ```mermaid
 flowchart TD
-    A["Capstone v1<br/>(private archive)"] -->|"publication-lag audit, 4 Oct 2026"| B["Original evidence withdrawn"]
-    B --> C["Point-in-time evaluation<br/>(private archive)"]
-    C --> D["Research program"]
-    D --> E["This repository<br/>code, synthetic fixtures,<br/>79 synthetic tests"]
+    A["Capstone v1<br/>(private archive)"] -->|"publication-lag<br/>audit, 4 Oct 2026"| B["Original<br/>evidence<br/>withdrawn"]
+    B --> C["Point-in-time<br/>evaluation<br/>(private archive)"]
+    C --> D["Research<br/>program"]
+    D --> E["This repository<br/>code, synthetic<br/>fixtures,<br/>79 synthetic<br/>tests"]
 ```
 
 Public code repository: [https://github.com/Salih04/financeiq-research-code](https://github.com/Salih04/financeiq-research-code). Research support only; not investment advice.
