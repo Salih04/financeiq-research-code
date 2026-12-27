@@ -1,6 +1,6 @@
 # FinanceIQ research code
 
-FinanceIQ began as a university capstone on Borsa Istanbul stocks. It asked one question: does a score built from one year's company fundamentals rank companies by the next year's return? A publication-lag audit on 4 October 2026 withdrew the capstone's original evidence, and it was replaced by a point-in-time evaluation. The project now continues as a research program aimed at papers. This repository holds the code, synthetic test fixtures and paper design documents. It holds no data and no results.
+FinanceIQ began as my bachelor thesis at Bahçeşehir University (grade A), a study of Borsa Istanbul stocks. It asked one question: does a score built from one year's company fundamentals rank companies by the next year's return? A publication-lag audit on 4 October 2026 withdrew the capstone's original evidence, and it was replaced by a point-in-time evaluation. The project now continues as a research program aimed at papers. This repository holds the code, synthetic test fixtures and paper design documents. It holds no data and no results.
 
 ```mermaid
 flowchart TD
